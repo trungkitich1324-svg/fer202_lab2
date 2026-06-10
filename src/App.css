@@ -1,0 +1,45 @@
+.app-main {
+  flex: 1;
+}
+
+.hero-banner {
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+.section-title {
+  margin-bottom: 1rem;
+  text-align: left;
+}
+
+.product-card {
+  min-height: 100%;
+}
+
+.product-card .btn {
+  min-width: 140px;
+}
+
+.footer-site {
+  margin-top: 3rem;
+  background: #0f172a;
+  color: white;
+  padding: 2rem 0;
+}
+
+.footer-site a {
+  color: #93c5fd;
+  text-decoration: none;
+}
+
+.footer-site p,
+.footer-site small {
+  margin-bottom: 0.5rem;
+}
+
+@media (max-width: 768px) {
+  .section-title {
+    text-align: center;
+  }
+}
